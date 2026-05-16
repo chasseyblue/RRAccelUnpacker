@@ -1,7 +1,8 @@
 # RRAccelUnpacker
 Ridge Racer Accelerated / Ridge Racer Accelerated HD Unpacker
 
-Python script that decompresses carx.dat archives, and outputs the geometry with UVs as OBJH+MTL.
+Python script that decompresses .dat archives, and outputs the geometry with UVs as OBJH+MTL.
+Both vehicles and world is supported
 
 
 ## Outputs
@@ -19,7 +20,13 @@ Python script that decompresses carx.dat archives, and outputs the geometry with
 
 > Adjust for your operating system and environment variables if needed
 
+*rra_unpacker.py*
+
 `python rra_unpacker.py ./car*.dat -o exported_cars --scale 0.001`
+
+*rra_wunpacker.py*
+
+`python rra_wunpacker.py CSTheExtremeOvalMdl.dat --tex CSTheExtremeOvalTex.dat -o CSTheExtremeOval_out --scale 0.001`
 
 ## Requirements
 - Ridge Racer Accelerated IPA
